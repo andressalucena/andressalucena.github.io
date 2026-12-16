@@ -12,7 +12,7 @@
 <meta property="og:title" content="EPOC GO · Case · Andressa Lucena">
 <meta property="og:description" content="Redesign de um app de pedidos e pagamento na mesa para bares e restaurantes. O objetivo era simples: fazer as pessoas quererem usar.">
 <meta property="og:url" content="https://andressalucena.github.io/case-epoc-go.html">
-<meta property="og:image" content="https://andressalucena.github.io/images/previa-roxa.jpg">
+<meta property="og:image" content="https://andressalucena.github.io/images/previa-violeta.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="EPOC GO · Case · Andressa Lucena">
 <meta name="twitter:description" content="Redesign de um app de pedidos e pagamento na mesa para bares e restaurantes. O objetivo era simples: fazer as pessoas quererem usar.">
-<meta name="twitter:image" content="https://andressalucena.github.io/images/previa-roxa.jpg">
+<meta name="twitter:image" content="https://andressalucena.github.io/images/previa-violeta.jpg">
 <meta name="claude:search" content="Página de case study do portfólio de uma Product Designer: EPOC GO — Case · Andressa Lucena. Tema escuro minimalista com acento lilás, seções numeradas, índice do case, legendas numeradas nas imagens e barra de progresso de leitura.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,7 +28,7 @@
 <style>
   :root{
     --paper:#0F0F12;--panel:#17171C;--ink:#ECECEA;--ink-soft:#9A9AA4;--ink-faint:#80808A;
-    --accent:#C49BF5;--accent-ink:#C49BF5;--line:#242430;
+    --accent:#9443FF;--accent-ink:#A86BFF;--line:#242430;
     --sans:'Hanken Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',monospace;
   }
   *{margin:0;padding:0;box-sizing:border-box}
@@ -42,7 +42,7 @@
 
   #cur{display:none}
   #cur svg{display:block;filter:drop-shadow(0 2px 5px rgba(0,0,0,.45))}
-  #cur .lbl{position:absolute;left:15px;top:17px;background:var(--accent);color:#141018;font-family:var(--mono);font-size:11px;font-weight:500;padding:3px 8px;border-radius:0 9px 9px 9px;white-space:nowrap}
+  #cur .lbl{position:absolute;left:15px;top:17px;background:var(--accent);color:#FFFFFF;font-family:var(--mono);font-size:11px;font-weight:500;padding:3px 8px;border-radius:0 9px 9px 9px;white-space:nowrap}
   @media(pointer:coarse){body{cursor:auto}#cur{display:none}}
 
   nav{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--paper) 78%,transparent);backdrop-filter:blur(14px)}
@@ -174,8 +174,8 @@
   /* grid bg + scroll reveal */
   html{background:var(--paper)}
   body{background:transparent !important}
-  body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(196,155,245,.05) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent)}
-  body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(196,155,245,.26) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%);mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%)}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(148,67,255,.05) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent)}
+  body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(148,67,255,.26) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%);mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%)}
   .sr{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.75,.3,1),transform .7s cubic-bezier(.2,.75,.3,1);will-change:opacity,transform}
   .sr.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.sr{opacity:1 !important;transform:none !important;transition:none}}
@@ -257,7 +257,7 @@
   .contato .wa:hover{transform:translateY(-2px)}
   .livelink:hover,.live:hover{transform:translateY(-2px)}
   .toc-i a{transition:border-color .45s var(--ease),color .45s var(--ease),background .45s var(--ease) !important}
-  .toc-i a:hover{background:rgba(196,155,245,.06)}
+  .toc-i a:hover{background:rgba(148,67,255,.06)}
   @media(pointer:coarse){.reveal,.sr{filter:none !important}}
   body::after{transition:opacity .6s var(--ease)}
   @media(prefers-reduced-motion:reduce){
@@ -287,7 +287,7 @@
 </head>
 <body>
 
-<div id="cur"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 2L17 9.5L10 11L7.5 18L3 2Z" fill="#C49BF5" stroke="#0F0F12" stroke-width="1.3" stroke-linejoin="round"/></svg><span class="lbl"><span style="display:inline-block;width:7px;height:7px;background:#fff;border-radius:1px;vertical-align:middle"></span></span></div>
+<div id="cur"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 2L17 9.5L10 11L7.5 18L3 2Z" fill="#9443FF" stroke="#0F0F12" stroke-width="1.3" stroke-linejoin="round"/></svg><span class="lbl"><span style="display:inline-block;width:7px;height:7px;background:#fff;border-radius:1px;vertical-align:middle"></span></span></div>
 <svg width="0" height="0" style="position:absolute"><symbol id="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 1 0 9.8 9.8Z" fill="currentColor"/></symbol></svg>
 
 <nav>
@@ -364,10 +364,10 @@
     <p class="body">Usei o Duplo Diamante: primeiro entender e definir o problema certo, depois desenvolver e entregar a solução.</p>
     <div class="diagram">
       <svg viewBox="0 0 1000 280" xmlns="http://www.w3.org/2000/svg" font-family="Hanken Grotesk, sans-serif">
-        <polygon points="40,150 250,60 460,150 250,240" fill="#C49BF5" fill-opacity="0.08" stroke="#C49BF5" stroke-width="1.4"/>
-        <polygon points="540,150 750,60 960,150 750,240" fill="#C49BF5" fill-opacity="0.16" stroke="#C49BF5" stroke-width="1.4"/>
-        <text x="250" y="34" text-anchor="middle" fill="#C49BF5" font-size="14" font-weight="600" letter-spacing="1">PROBLEMA</text>
-        <text x="750" y="34" text-anchor="middle" fill="#C49BF5" font-size="14" font-weight="600" letter-spacing="1">SOLUÇÃO</text>
+        <polygon points="40,150 250,60 460,150 250,240" fill="#9443FF" fill-opacity="0.08" stroke="#9443FF" stroke-width="1.4"/>
+        <polygon points="540,150 750,60 960,150 750,240" fill="#9443FF" fill-opacity="0.16" stroke="#9443FF" stroke-width="1.4"/>
+        <text x="250" y="34" text-anchor="middle" fill="#9443FF" font-size="14" font-weight="600" letter-spacing="1">PROBLEMA</text>
+        <text x="750" y="34" text-anchor="middle" fill="#9443FF" font-size="14" font-weight="600" letter-spacing="1">SOLUÇÃO</text>
         <text x="150" y="156" text-anchor="middle" fill="#ECECEA" font-size="15" font-weight="500">Discovery</text>
         <text x="355" y="156" text-anchor="middle" fill="#ECECEA" font-size="15" font-weight="500">Define</text>
         <text x="645" y="156" text-anchor="middle" fill="#ECECEA" font-size="15" font-weight="500">Develop</text>

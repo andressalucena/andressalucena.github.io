@@ -12,7 +12,7 @@
 <meta property="og:title" content="Fino Design System · Multimarca · Case · Andressa Lucena">
 <meta property="og:description" content="Um sistema para dar consistência e velocidade a vários produtos, marcas e plataformas de uma startup em ritmo acelerado.">
 <meta property="og:url" content="https://andressalucena.github.io/case-fino-ds.html">
-<meta property="og:image" content="https://andressalucena.github.io/images/previa-roxa.jpg">
+<meta property="og:image" content="https://andressalucena.github.io/images/previa-violeta.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fino Design System · Multimarca · Case · Andressa Lucena">
 <meta name="twitter:description" content="Um sistema para dar consistência e velocidade a vários produtos, marcas e plataformas de uma startup em ritmo acelerado.">
-<meta name="twitter:image" content="https://andressalucena.github.io/images/previa-roxa.jpg">
+<meta name="twitter:image" content="https://andressalucena.github.io/images/previa-violeta.jpg">
 <meta name="claude:search" content="Página de case study do portfólio de uma Product Designer: Fino Design System · Multimarca · Case · Andressa Lucena. Tema escuro minimalista com acento lilás, seções numeradas, índice do case, legendas numeradas nas imagens e barra de progresso de leitura.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,7 +28,7 @@
 <style>
   :root{
     --paper:#0F0F12;--panel:#17171C;--ink:#ECECEA;--ink-soft:#9A9AA4;--ink-faint:#80808A;
-    --accent:#C49BF5;--accent-ink:#C49BF5;--line:#242430;
+    --accent:#9443FF;--accent-ink:#A86BFF;--line:#242430;
     --sans:'Hanken Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',monospace;
   }
   *{margin:0;padding:0;box-sizing:border-box}
@@ -129,7 +129,7 @@
   body{cursor:auto}
   #cur{display:none}
   #cur svg{display:block;filter:drop-shadow(0 2px 5px rgba(0,0,0,.45))}
-  #cur .lbl{position:absolute;left:15px;top:17px;background:var(--accent);color:#141018;font-family:var(--mono);font-size:11px;font-weight:500;padding:3px 8px;border-radius:0 9px 9px 9px;white-space:nowrap}
+  #cur .lbl{position:absolute;left:15px;top:17px;background:var(--accent);color:#FFFFFF;font-family:var(--mono);font-size:11px;font-weight:500;padding:3px 8px;border-radius:0 9px 9px 9px;white-space:nowrap}
   @media(pointer:coarse){body{cursor:auto}#cur{display:none}}
   footer .footmotto{max-width:1180px;margin:0 auto;padding:48px 56px 4px;text-align:center;font-size:clamp(16px,1.9vw,21px);font-weight:500;letter-spacing:-.01em;color:var(--ink)}
   footer .footmotto b{color:var(--accent-ink);font-weight:600}
@@ -138,8 +138,8 @@
   /* grid bg + scroll reveal */
   html{background:var(--paper)}
   body{background:transparent !important}
-  body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(196,155,245,.05) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent)}
-  body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(196,155,245,.26) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%);mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%)}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(148,67,255,.05) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent)}
+  body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(148,67,255,.26) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%);mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%)}
   .sr{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.75,.3,1),transform .7s cubic-bezier(.2,.75,.3,1);will-change:opacity,transform}
   .sr.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.sr{opacity:1 !important;transform:none !important;transition:none}}
@@ -221,7 +221,7 @@
   .contato .wa:hover{transform:translateY(-2px)}
   .livelink:hover,.live:hover{transform:translateY(-2px)}
   .toc-i a{transition:border-color .45s var(--ease),color .45s var(--ease),background .45s var(--ease) !important}
-  .toc-i a:hover{background:rgba(196,155,245,.06)}
+  .toc-i a:hover{background:rgba(148,67,255,.06)}
   @media(pointer:coarse){.reveal,.sr{filter:none !important}}
   body::after{transition:opacity .6s var(--ease)}
   @media(prefers-reduced-motion:reduce){
@@ -232,7 +232,7 @@
   }
 
   .mstage{position:relative;padding:28px 0}
-  .mstage::before{content:"";position:absolute;inset:-20px -60px;background:radial-gradient(closest-side,var(--glow,rgba(196,155,245,.25)),transparent);filter:blur(24px);pointer-events:none}
+  .mstage::before{content:"";position:absolute;inset:-20px -60px;background:radial-gradient(closest-side,var(--glow,rgba(148,67,255,.25)),transparent);filter:blur(24px);pointer-events:none}
   .mstage>*{position:relative}
   .bmock{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#1a1a20;box-shadow:0 40px 90px rgba(0,0,0,.55)}
   .bbar{display:flex;align-items:center;gap:14px;padding:12px 14px;border-bottom:1px solid var(--line);background:#17171c}
@@ -252,7 +252,7 @@
 </style>
 </head>
 <body>
-<div id="cur"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 2L17 9.5L10 11L7.5 18L3 2Z" fill="#C49BF5" stroke="#0F0F12" stroke-width="1.3" stroke-linejoin="round"/></svg><span class="lbl"><span style="display:inline-block;width:7px;height:7px;background:#fff;border-radius:1px;vertical-align:middle"></span></span></div>
+<div id="cur"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 2L17 9.5L10 11L7.5 18L3 2Z" fill="#9443FF" stroke="#0F0F12" stroke-width="1.3" stroke-linejoin="round"/></svg><span class="lbl"><span style="display:inline-block;width:7px;height:7px;background:#fff;border-radius:1px;vertical-align:middle"></span></span></div>
 
 <svg width="0" height="0" style="position:absolute"><symbol id="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 1 0 9.8 9.8Z" fill="currentColor"/></symbol></svg>
 
