@@ -11,7 +11,7 @@
 <style>
   :root{
     --paper:#0F0F12;--panel:#17171C;--ink:#ECECEA;--ink-soft:#9A9AA4;--ink-faint:#80808A;
-    --accent:#C49BF5;--line:#242430;
+    --accent:#2E4BFF;--accent-ink:#7B8CFF;--line:#242430;
     --sans:'Hanken Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',monospace;
   }
   *{margin:0;padding:0;box-sizing:border-box}
@@ -26,14 +26,14 @@
   nav{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--paper) 78%,transparent);backdrop-filter:blur(14px)}
   nav .wide{display:flex;align-items:center;justify-content:space-between;height:82px}
   .brand{font-size:16px;font-weight:500;display:flex;align-items:center;gap:8px}
-  .brand .moon{color:var(--accent);font-size:13px}
+  .brand .moon{color:var(--accent-ink);font-size:13px}
   .back{font-family:var(--mono);font-size:12.5px;color:var(--ink-soft);text-decoration:none;transition:.2s}
   .back:hover{color:var(--ink)}
 
   .hero{padding:96px 0 56px}
   .crumb{font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:34px}
   .hero h1{font-size:clamp(44px,8vw,104px);font-weight:500;letter-spacing:-.05em;line-height:.94}
-  .hero .tagline{margin-top:14px;font-size:clamp(17px,2vw,22px);color:var(--accent);font-weight:500;letter-spacing:-.01em}
+  .hero .tagline{margin-top:14px;font-size:clamp(17px,2vw,22px);color:var(--accent-ink);font-weight:500;letter-spacing:-.01em}
   .hero .sub{margin-top:26px;font-size:clamp(18px,2.1vw,24px);color:var(--ink-soft);max-width:54ch;line-height:1.5}
   .factbar{margin-top:52px;border-top:1px solid var(--line);padding:30px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
   .factbar .f span{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:8px}
@@ -48,9 +48,9 @@
   @media(max-width:680px){.hero-visual{padding:0 24px}}
 
   section{padding:96px 0}
-  .eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:24px}
+  .eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:24px}
   h2{font-size:clamp(28px,4vw,46px);font-weight:500;letter-spacing:-.035em;line-height:1.1;margin-bottom:24px}
-  h2 .q{color:var(--accent)}
+  h2 .q{color:var(--accent-ink)}
   p.body{font-size:17px;color:var(--ink-soft);line-height:1.75;margin-bottom:18px;max-width:64ch}
   p.body strong{color:var(--ink);font-weight:500}
   .pull{font-size:clamp(19px,2.4vw,26px);font-weight:500;letter-spacing:-.02em;line-height:1.4;color:var(--ink);border-left:2px solid var(--accent);padding-left:20px;margin:6px 0;max-width:48ch}
@@ -75,7 +75,7 @@
   .br{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
   @media(max-width:680px){.br{grid-template-columns:1fr}}
   .bx{border:1px solid var(--line);border-radius:10px;padding:16px;background:var(--paper)}
-  .bx .p{display:inline-block;font-family:var(--mono);font-size:11px;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line));border-radius:100px;padding:2px 8px;margin-bottom:9px}
+  .bx .p{display:inline-block;font-family:var(--mono);font-size:11px;color:var(--accent-ink);border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line));border-radius:100px;padding:2px 8px;margin-bottom:9px}
   .bx h5{font-size:15px;font-weight:600;margin-bottom:5px}
   .bx p{font-size:12px;color:var(--ink-soft);line-height:1.5}
   .flow{margin-top:16px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
@@ -98,11 +98,11 @@
   .nextnav a{text-decoration:none;color:var(--ink)}
   .nextnav .nl{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:8px}
   .nextnav .nt{font-size:24px;font-weight:500;letter-spacing:-.02em;transition:.2s}
-  .nextnav .nt:hover{color:var(--accent)}
+  .nextnav .nt:hover{color:var(--accent-ink)}
   .nextnav .right{text-align:right}
 
   footer .wide{border-top:1px solid var(--line);padding:34px 0;display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--ink-faint)}
-  footer .moon{color:var(--accent);font-size:12px}
+  footer .moon{color:var(--accent-ink);font-size:12px}
   @media(max-width:680px){footer .wide{flex-direction:column;gap:12px;text-align:center}}
 
   .reveal{opacity:0;transform:translateY(18px);animation:rise 1s cubic-bezier(.2,.7,.3,1) forwards}
@@ -112,17 +112,17 @@
   body{cursor:auto}
   #cur{display:none}
   #cur svg{display:block;filter:drop-shadow(0 2px 5px rgba(0,0,0,.45))}
-  #cur .lbl{position:absolute;left:15px;top:17px;background:var(--accent);color:#141018;font-family:var(--mono);font-size:11px;font-weight:500;padding:3px 8px;border-radius:0 9px 9px 9px;white-space:nowrap}
+  #cur .lbl{position:absolute;left:15px;top:17px;background:var(--accent);color:#FFFFFF;font-family:var(--mono);font-size:11px;font-weight:500;padding:3px 8px;border-radius:0 9px 9px 9px;white-space:nowrap}
   @media(pointer:coarse){body{cursor:auto}#cur{display:none}}
   footer .footmotto{max-width:1180px;margin:0 auto;padding:48px 56px 4px;text-align:center;font-size:clamp(16px,1.9vw,21px);font-weight:500;letter-spacing:-.01em;color:var(--ink)}
-  footer .footmotto b{color:var(--accent);font-weight:600}
+  footer .footmotto b{color:var(--accent-ink);font-weight:600}
   footer .footmotto .sq{display:inline-block;width:8px;height:8px;background:var(--accent);border-radius:1px;margin-left:8px;vertical-align:middle}
   @media(max-width:680px){footer .footmotto{padding:40px 24px 4px}}
   /* grid bg + scroll reveal */
   html{background:var(--paper)}
   body{background:transparent !important}
-  body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(196,155,245,.05) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent)}
-  body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(196,155,245,.26) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%);mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%)}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(46,75,255,.05) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 90%,transparent)}
+  body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(to right,rgba(46,75,255,.26) 1px,transparent 1px);background-size:74px 74px;-webkit-mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%);mask-image:radial-gradient(300px circle at var(--mx,-600px) var(--my,-600px),#000,transparent 72%)}
   .sr{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.75,.3,1),transform .7s cubic-bezier(.2,.75,.3,1);will-change:opacity,transform}
   .sr.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.sr{opacity:1 !important;transform:none !important;transition:none}}
@@ -130,19 +130,19 @@
   a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
 
   /* UX review: hierarquia, legendas e ritmo */
-  .eyebrow .enum{color:var(--accent);margin-right:12px}
+  .eyebrow .enum{color:var(--accent-ink);margin-right:12px}
   .eyebrow[id]{scroll-margin-top:110px}
   h2{text-wrap:balance}
   p.body{text-wrap:pretty}
   h2 + p.body{color:color-mix(in srgb,var(--ink) 82%,var(--ink-soft));font-size:18px}
   .cap,.pcap{font-size:12px !important;line-height:1.6;color:var(--ink-soft) !important;max-width:72ch;margin-top:14px !important}
   .cap[style*="center"],.pcap{margin-left:auto;margin-right:auto}
-  .cap .fig,.pcap .fig{color:var(--accent);margin-right:10px;letter-spacing:.04em}
+  .cap .fig,.pcap .fig{color:var(--accent-ink);margin-right:10px;letter-spacing:.04em}
   .toc{margin-top:28px;display:flex;gap:10px 18px;align-items:baseline;flex-wrap:wrap}
   .toc-l{font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-faint);flex:none}
   .toc-i{display:flex;flex-wrap:wrap;gap:8px}
   .toc-i a{font-family:var(--mono);font-size:11.5px;color:var(--ink-soft);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;transition:border-color .25s,color .25s}
-  .toc-i a span{color:var(--accent);margin-right:7px}
+  .toc-i a span{color:var(--accent-ink);margin-right:7px}
   .toc-i a:hover{border-color:var(--accent);color:var(--ink)}
   #rprog{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:200;pointer-events:none}
   @media(max-width:680px){.toc-i a{font-size:11px;padding:5px 10px}h2 + p.body{font-size:17px}}
@@ -204,7 +204,7 @@
   .contato .wa:hover{transform:translateY(-2px)}
   .livelink:hover,.live:hover{transform:translateY(-2px)}
   .toc-i a{transition:border-color .45s var(--ease),color .45s var(--ease),background .45s var(--ease) !important}
-  .toc-i a:hover{background:rgba(196,155,245,.06)}
+  .toc-i a:hover{background:rgba(46,75,255,.06)}
   @media(pointer:coarse){.reveal,.sr{filter:none !important}}
   body::after{transition:opacity .6s var(--ease)}
   @media(prefers-reduced-motion:reduce){
@@ -215,7 +215,7 @@
   }
 
   .mstage{position:relative;padding:28px 0}
-  .mstage::before{content:"";position:absolute;inset:-20px -60px;background:radial-gradient(closest-side,var(--glow,rgba(196,155,245,.25)),transparent);filter:blur(24px);pointer-events:none}
+  .mstage::before{content:"";position:absolute;inset:-20px -60px;background:radial-gradient(closest-side,var(--glow,rgba(46,75,255,.25)),transparent);filter:blur(24px);pointer-events:none}
   .mstage>*{position:relative}
   .bmock{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#1a1a20;box-shadow:0 40px 90px rgba(0,0,0,.55)}
   .bbar{display:flex;align-items:center;gap:14px;padding:12px 14px;border-bottom:1px solid var(--line);background:#17171c}
@@ -235,13 +235,13 @@
 </style>
 </head>
 <body>
-<div id="cur"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 2L17 9.5L10 11L7.5 18L3 2Z" fill="#C49BF5" stroke="#0F0F12" stroke-width="1.3" stroke-linejoin="round"/></svg><span class="lbl">🌙</span></div>
+<div id="cur"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 2L17 9.5L10 11L7.5 18L3 2Z" fill="#2E4BFF" stroke="#0F0F12" stroke-width="1.3" stroke-linejoin="round"/></svg><span class="lbl"><span style="display:inline-block;width:7px;height:7px;background:#fff;border-radius:1px;vertical-align:middle"></span></span></div>
 
 <svg width="0" height="0" style="position:absolute"><symbol id="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 1 0 9.8 9.8Z" fill="currentColor"/></symbol></svg>
 
 <nav>
   <div class="wide">
-    <a class="brand" href="index.html" style="text-decoration:none;color:inherit"><svg class="moon"><use href="#moon"/></svg>Andressa Lucena</a>
+    <a class="brand" href="index.html" style="text-decoration:none;color:inherit"><span style="display:inline-block;width:9px;height:9px;background:var(--accent);border-radius:1px;margin-right:10px;vertical-align:middle"></span>Andressa Lucena</a>
     <a class="back" href="index.html#work">← voltar aos projetos</a>
   </div>
 </nav>
@@ -380,7 +380,7 @@
 </div>
 
 <footer>
-  <div class="footmotto">Designing the <b>future</b> one pixel at a time.<span class="sq"></span></div>
+  <div class="footmotto">Product Designer · B2B, SaaS e Design Systems<span class="sq"></span></div>
   <div class="wide"><span>© 2026 Andressa Lucena</span><span>case Fino Design System <svg class="moon"><use href="#moon"/></svg></span></div>
 </footer>
 
